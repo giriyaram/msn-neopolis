@@ -34,7 +34,7 @@ export const faqs: Array<{ question: string; answer: string }> = [
   },
   {
     question: "What is the payment structure?",
-    answer: `The payment plan is ${paymentPlan.label}: five instalments of 20% each, payable across the milestones in the official payment schedule. The MSN team can share the schedule with you.`,
+    answer: `The payment plan is ${paymentPlan.label}: five instalments of 20% each, one a year from Year 1 to Year 5, as per the official payment schedule. The MSN team can share the schedule with you.`,
   },
   {
     question: "What is the pre-launch offer?",

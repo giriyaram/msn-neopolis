@@ -164,7 +164,12 @@ function PaymentPlan() {
 
                 <div className="flex min-w-0 flex-1 items-stretch justify-between gap-3 bg-canvas/55">
                   <div className="min-w-0 py-3 pl-3.5 sm:pl-5 lg:py-4">
-                    <p className="font-medium leading-snug text-fg sm:text-[1.0625rem]">{stage.title}</p>
+                    <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1 font-medium leading-snug text-fg sm:text-[1.0625rem]">
+                      {stage.title}
+                      <span className="bg-deep/10 px-2 py-0.5 text-caption font-medium tabular-nums text-strong">
+                        Year {stage.year}
+                      </span>
+                    </p>
                     <p className="mt-0.5 text-caption text-muted sm:text-small">{stage.when}</p>
                   </div>
                   <p className="grid w-[4.25rem] shrink-0 place-items-center bg-deep/[0.06] font-serif text-[1.75rem] leading-none font-light tabular-nums text-strong sm:w-28 sm:text-[2.5rem]">
