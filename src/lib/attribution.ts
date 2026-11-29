@@ -30,12 +30,19 @@ export type Touch = Partial<Record<Key, string>> & {
 export type Attribution = { first: Touch | null; last: Touch | null };
 
 const STORAGE_KEY = "msn_attribution";
+/** Both touches are kept for at most 90 days (the GCLID lifetime), as stated in the privacy policy. */
 const FIRST_TOUCH_TTL_MS = 90 * 24 * 60 * 60 * 1000;
+
+const fresh = (touch: Touch | null) =>
+  touch && Date.now() - Date.parse(touch.captured_at) <= FIRST_TOUCH_TTL_MS ? touch : null;
 
 function read(): Attribution {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (raw) return JSON.parse(raw) as Attribution;
+    if (raw) {
+      const stored = JSON.parse(raw) as Attribution;
+      return { first: fresh(stored.first), last: fresh(stored.last) };
+    }
   } catch {
     // Unavailable or corrupt — start fresh.
   }

@@ -56,7 +56,8 @@ Before launch, confirm with MSN that every render in `public/media/` is approved
 **Information still required**
 
 - **RERA registration** — set `project.rera` in `project.ts`. It then appears in the footer automatically.
-- **Statutory disclosures, privacy policy, terms** — `/privacy` and `/terms` are holding pages. Replace them with MSN's approved legal text.
+- **Privacy policy**: published at `/privacy` from `src/content/privacy.ts`. The operator is Realvision Reality Consultancy (channel partner), contact office@realvision.team / +91 90324 58800, RERA Agent No. A01100003800. It follows the Realvision policy used on raghavakondapur.com, adapted to what this site collects. **Update it whenever the site starts collecting something new.**
+- **Terms and statutory disclosures**: `/terms` is still a holding page. Replace it with approved legal text.
 - **Verified travel times** for the location section. Until supplied, the page links to live Google Maps journey times instead of quoting distances. The map is a labelled schematic (relative positions only).
 - **Tower allocation per size** — not supplied, so the page says availability is "confirmed by the MSN team".
 - **Sales phone number**: +91 90324 58800 is the default for every Call and WhatsApp button. To change it, set `NEXT_PUBLIC_SALES_PHONE` (E.164).
@@ -196,7 +197,7 @@ These preselect the residence tabs, floor-plan viewer and enquiry form. The desi
 
 - Unique title, description and canonical URL. Open Graph and Twitter metadata, with a generated share image until the hero render is supplied.
 - JSON-LD: `ApartmentComplex` and `FAQPage`, both generated from the same project data.
-- `sitemap.xml` and `robots.txt` (`/api/` and `/design-system` disallowed). Legal pages are `noindex`.
+- `sitemap.xml` and `robots.txt` (`/api/` and `/design-system` disallowed). `/privacy` is indexable and listed in the sitemap. `/terms` (holding page) is `noindex`.
 - The page is prerendered as static HTML. The hero headline is plain text (no entrance animation), so it is the fast LCP element. Fonts are self-hosted via `next/font`.
 - Scroll reveals are CSS-only. All motion is disabled for reduced-motion users.
 - Native `<dialog>` for the menu and plan zoom. Native radio inputs for every selector. Native `<details>` for the FAQ.

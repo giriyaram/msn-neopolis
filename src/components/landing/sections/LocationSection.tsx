@@ -34,7 +34,7 @@ const locationLead = (
 function LocationHeading({ className }: { className?: string }) {
   return (
     <>
-      <Eyebrow index="08" rule>
+      <Eyebrow index="09" rule>
         Location
       </Eyebrow>
       <Heading id="location-title" className={className}>

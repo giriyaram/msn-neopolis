@@ -81,7 +81,7 @@ export function HeroSection() {
         </h1>
         <Lead className="mt-8 max-w-[40rem] animate-rise text-canvas/85" style={delay(360)}>
           Discover expansive 3 &amp; 4 BHK luxury residences in an iconic 56-storey residential
-          development, set across 7 acres in Neopolis, Kokapet.
+          development, set across {project.areaAcres} acres in Neopolis, Kokapet.
         </Lead>
 
         <div className="mt-10 flex animate-rise flex-col gap-3 sm:flex-row sm:gap-4" style={delay(480)}>

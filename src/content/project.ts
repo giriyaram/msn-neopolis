@@ -15,7 +15,7 @@ export const project = {
   city: "Hyderabad",
   region: "Telangana",
   country: "IN",
-  areaAcres: 7,
+  areaAcres: 7.7,
   towers: 3,
   floors: 56,
   skyPavilions: 8,
@@ -140,5 +140,5 @@ export const locations = [
 
 export const contactCopy = {
   consent:
-    "By submitting this form, you agree to be contacted by the MSN team regarding your enquiry, subject to the privacy policy.",
+    "By submitting this form, you agree to be contacted by call, WhatsApp or SMS about your enquiry, as described in our privacy policy.",
 } as const;

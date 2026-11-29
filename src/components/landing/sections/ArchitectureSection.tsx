@@ -37,7 +37,7 @@ export function ArchitectureSection() {
       <div className="container-content section-y">
         <div className="grid-12 gap-y-10">
           <div className="col-span-full lg:col-span-7" data-reveal>
-            <Eyebrow index="04" rule>
+            <Eyebrow index="05" rule>
               Architecture
             </Eyebrow>
             <Heading id="architecture-title" className="mt-6 max-w-[13ch]">
@@ -87,7 +87,7 @@ export function SkyPavilionsSection() {
           </p>
         </div>
         <div className="col-span-full self-end lg:col-span-6 lg:col-start-7" data-reveal>
-          <Eyebrow index="05" rule>
+          <Eyebrow index="06" rule>
             Sky pavilions
           </Eyebrow>
           <Heading id="pavilions-title" className="mt-6 max-w-[14ch]">
@@ -164,7 +164,7 @@ export function AmenitiesSection() {
     <Section id="amenities" tone="panel" aria-labelledby="amenities-title">
       <div className="grid-12 gap-y-12">
         <div className="col-span-full lg:col-span-6" data-reveal>
-          <Eyebrow index="06" rule>
+          <Eyebrow index="07" rule>
             Clubhouse &amp; amenities
           </Eyebrow>
           <Heading id="amenities-title" className="mt-6 max-w-[12ch]">
@@ -228,7 +228,7 @@ export function SpecificationsSection() {
     <Section id="specifications" aria-labelledby="specs-title">
       <div className="grid-12 gap-y-16">
         <div className="col-span-full lg:col-span-6" data-reveal>
-          <Eyebrow index="07" rule>
+          <Eyebrow index="08" rule>
             Specifications
           </Eyebrow>
           <Heading id="specs-title" className="mt-6 max-w-[13ch]">

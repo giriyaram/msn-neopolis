@@ -25,7 +25,7 @@ import { EnquirySection, FaqSection } from "@/components/landing/sections/Enquir
 
 const title = "MSN Neopolis, Kokapet | Luxury 3 & 4 BHK Apartments in Hyderabad";
 const description =
-  "Luxury 3 & 4 BHK residences of 2,424–4,545 SFT at MSN Neopolis, Neopolis, Kokapet — 3 towers, 56 floors, 7 acres. Starting from ₹3.2 Cr. Explore floor plans and the pre-launch offer.";
+  `Luxury 3 & 4 BHK residences of 2,424–4,545 SFT at MSN Neopolis, Neopolis, Kokapet — 3 towers, 56 floors, ${project.areaAcres} acres. Starting from ₹3.2 Cr. Explore floor plans and the pre-launch offer.`;
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -46,10 +46,10 @@ export const metadata: Metadata = {
 const nav: NavLink[] = [
   { label: "Overview", href: "#overview" },
   { label: "Residences", href: "#residences" },
+  { label: "Pricing", href: "#pricing" },
   { label: "Architecture", href: "#architecture" },
   { label: "Amenities", href: "#amenities" },
   { label: "Location", href: "#location" },
-  { label: "Pricing", href: "#pricing" },
 ];
 
 function StructuredData() {
@@ -104,12 +104,12 @@ export default function Home() {
         <OverviewSection />
         <ResidencesSection />
         <FloorPlansSection />
+        <PricingSection />
         <ArchitectureSection />
         <SkyPavilionsSection />
         <AmenitiesSection />
         <SpecificationsSection />
         <LocationSection />
-        <PricingSection />
         <OfferSection />
         <EnquirySection />
         <FaqSection />

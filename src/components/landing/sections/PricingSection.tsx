@@ -26,7 +26,7 @@ export function PricingSection() {
     <Section id="pricing" aria-labelledby="pricing-title">
       <div className="grid-12 gap-y-10">
         <div className="col-span-full lg:col-span-7" data-reveal>
-          <Eyebrow index="09" rule>
+          <Eyebrow index="04" rule>
             Pricing
           </Eyebrow>
           <Heading id="pricing-title" className="mt-6 max-w-[15ch]">
@@ -106,8 +106,9 @@ function PaymentPlan() {
         </h3>
         <p
           className="mt-8 font-serif text-[clamp(2.5rem,1.4rem+4.5vw,4.5rem)] leading-none font-light whitespace-nowrap tabular-nums text-strong lg:mt-10 lg:text-[clamp(2.75rem,0.5rem+3.6vw,4.5rem)]"
-          aria-label={`${paymentPlan.label} payment plan`}
         >
+          {/* aria-label isn't permitted on <p>, so the accessible text lives here */}
+          <span className="sr-only">{paymentPlan.label} payment plan</span>
           {ratio.map((n, i) => (
             <span key={i} aria-hidden>
               {i > 0 && <span className="mx-[0.14em] text-accent">:</span>}

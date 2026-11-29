@@ -29,7 +29,7 @@ export function OverviewSection() {
             Overview
           </Eyebrow>
           <Heading id="overview-title" className="mt-6 max-w-[15ch]">
-            Seven Acres. Three Towers. <em>A New Perspective on Luxury.</em>
+            {project.areaAcres} Acres. Three Towers. <em>A New Perspective on Luxury.</em>
           </Heading>
         </div>
         <div className="col-span-full self-end md:col-span-6 md:col-start-3 lg:col-span-4 lg:col-start-9" data-reveal>
